@@ -19,6 +19,7 @@ This playbook bridges that gap with plain-English explanations, safety checklist
 ```text
 ai-agent-prompt-and-cli-playbook/
 ├── README.md                           # Project overview, goals, and roadmap
+├── CONTRIBUTING.md                     # Guidelines for proposing guides and fixes
 ├── LICENSE                             # MIT License
 └── guides/
     ├── 01-cli-agent-basics.md          # How terminal AI agents work & essential safety habits
@@ -34,11 +35,12 @@ ai-agent-prompt-and-cli-playbook/
 - [x] Add [Guide 02: Reusable Prompt Templates for File & Content Tasks](guides/02-prompt-templates.md)
 - [x] Add [Guide 03: Pre-Flight Safety Checklist](guides/03-safe-workflow-checklist.md)
 - [x] Add [Guide 04: Real-World Troubleshooting Examples](guides/04-troubleshooting-examples.md)
-- [ ] Add community contribution guide (`CONTRIBUTING.md`) and workflow case studies
+- [x] Add [CONTRIBUTING.md](CONTRIBUTING.md) community contribution guide
+- [ ] Add real-world workflow case studies
 
 ## Contributing
 
-Suggestions, typo fixes, and beginner-friendly workflow examples are welcome. Feel free to open an **Issue** to propose a new guide topic or submit a **Pull Request** with improvements.
+Suggestions, typo fixes, and beginner-friendly workflow examples are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) or open an **Issue** to propose a new guide topic.
 
 ## License
 
