@@ -18,12 +18,13 @@ This playbook bridges that gap with plain-English explanations, safety checklist
 
 ```text
 ai-agent-prompt-and-cli-playbook/
-├── README.md                          # Project overview, goals, and roadmap
-├── LICENSE                            # MIT License
+├── README.md                           # Project overview, goals, and roadmap
+├── LICENSE                             # MIT License
 └── guides/
-    ├── 01-cli-agent-basics.md         # How terminal AI agents work & essential safety habits
-    ├── 02-prompt-templates.md         # Copy-paste prompt patterns for everyday tasks
-    └── 03-safe-workflow-checklist.md  # Pre-flight rules before letting an agent edit files
+    ├── 01-cli-agent-basics.md          # How terminal AI agents work & essential safety habits
+    ├── 02-prompt-templates.md          # Copy-paste prompt patterns for everyday tasks
+    ├── 03-safe-workflow-checklist.md   # Pre-flight rules before letting an agent edit files
+    └── 04-troubleshooting-examples.md  # Fixes for common terminal & agent mistakes
 ```
 
 ## Roadmap
@@ -32,7 +33,8 @@ ai-agent-prompt-and-cli-playbook/
 - [x] Add [Guide 01: CLI Agent Basics & Safety Habits](guides/01-cli-agent-basics.md)
 - [x] Add [Guide 02: Reusable Prompt Templates for File & Content Tasks](guides/02-prompt-templates.md)
 - [x] Add [Guide 03: Pre-Flight Safety Checklist](guides/03-safe-workflow-checklist.md)
-- [ ] Add real-world troubleshooting examples and community contribution guide
+- [x] Add [Guide 04: Real-World Troubleshooting Examples](guides/04-troubleshooting-examples.md)
+- [ ] Add community contribution guide (`CONTRIBUTING.md`) and workflow case studies
 
 ## Contributing
 
