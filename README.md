@@ -24,3 +24,20 @@ ai-agent-prompt-and-cli-playbook/
     ├── 01-cli-agent-basics.md         # How terminal AI agents work & essential safety habits
     ├── 02-prompt-templates.md         # Copy-paste prompt patterns for everyday tasks
     └── 03-safe-workflow-checklist.md  # Pre-flight rules before letting an agent edit files
+```
+
+## Roadmap
+
+- [x] Initialize public repository with MIT License
+- [x] Add [Guide 01: CLI Agent Basics & Safety Habits](guides/01-cli-agent-basics.md)
+- [x] Add [Guide 02: Reusable Prompt Templates for File & Content Tasks](guides/02-prompt-templates.md)
+- [x] Add [Guide 03: Pre-Flight Safety Checklist](guides/03-safe-workflow-checklist.md)
+- [ ] Add real-world troubleshooting examples and community contribution guide
+
+## Contributing
+
+Suggestions, typo fixes, and beginner-friendly workflow examples are welcome. Feel free to open an **Issue** to propose a new guide topic or submit a **Pull Request** with improvements.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
